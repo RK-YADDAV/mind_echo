@@ -1,0 +1,671 @@
+I want you to build a production-ready AI web application called "MindEcho".
+
+This is NOT a generic AI chatbot or mental health application.
+
+The goal is to build an AI-powered decision support platform for university students where they can safely discuss difficult life decisions, rehearse difficult conversations, receive anonymous wisdom from previous students, and manage financial decisions.
+
+The application should look like a modern premium SaaS product similar to Linear, Notion AI, Perplexity AI, or OpenAI ChatGPT.
+
+The UI should be elegant, minimal, animated, responsive, and highly polished.
+
+==================================================
+TECH STACK
+==================================================
+
+Frontend
+---------
+React.js
+Next.js
+TypeScript
+Tailwind CSS
+Framer Motion
+Shadcn UI
+React Query
+React Hook Form
+
+Backend
+---------
+FastAPI
+Python
+
+Database
+---------
+PostgreSQL
+
+Authentication
+---------
+JWT
+Google Login
+University Email Login
+
+AI
+---------
+Gemini API
+OpenAI API
+LangChain
+Vector Database (FAISS)
+
+Deployment
+---------
+Frontend -> Vercel
+
+Backend -> Railway / Render
+
+Database -> Neon PostgreSQL
+
+Storage -> Cloudinary
+
+==================================================
+DESIGN LANGUAGE
+==================================================
+
+Dark Mode
+
+Deep Navy background
+
+Glassmorphism
+
+Rounded cards
+
+Gradient buttons
+
+Smooth animations
+
+Beautiful typography
+
+Premium spacing
+
+Minimal icons
+
+Every page should feel like a billion-dollar startup.
+
+==================================================
+LANDING PAGE
+==================================================
+
+Build a premium landing page.
+
+Hero Section
+
+Large title
+
+"Not another mental health app.
+A system for the difficult decisions students never tell anyone."
+
+Subtitle
+
+CTA buttons
+
+Animated background
+
+Feature cards
+
+How it Works
+
+Architecture diagram
+
+Testimonials
+
+Footer
+
+Fully responsive
+
+==================================================
+LOGIN
+==================================================
+
+Google Login
+
+University Email Login
+
+OTP verification
+
+Forgot Password
+
+==================================================
+AFTER LOGIN
+==================================================
+
+Beautiful Dashboard
+
+Sidebar
+
+Top navbar
+
+Notification icon
+
+Profile
+
+Dark mode toggle
+
+Search
+
+Quick Actions
+
+Recent conversations
+
+Pinned conversations
+
+Analytics
+
+==================================================
+MAIN MODULES
+==================================================
+
+1.
+Decision & Identity Engine
+
+Students can describe a difficult decision.
+
+Examples
+
+Should I change my branch?
+
+Should I drop a semester?
+
+Should I reject placement?
+
+Should I prepare for UPSC?
+
+Should I pursue startup?
+
+AI should
+
+Analyze
+
+Ask follow-up questions
+
+Generate pros and cons
+
+Generate decision tree
+
+Risk analysis
+
+Outcome prediction
+
+Show similar anonymous experiences
+
+Suggest next steps
+
+==================================================
+
+2.
+Conversation Rehearsal Bot
+
+This is one of the core modules.
+
+Students can rehearse conversations with
+
+Parents
+
+Professor
+
+Friend
+
+Partner
+
+Recruiter
+
+Placement Officer
+
+Faculty Advisor
+
+AI should roleplay realistically.
+
+Allow selecting
+
+Tone
+
+Strict Parent
+
+Supportive Parent
+
+Emotional Parent
+
+Angry Parent
+
+Logical Parent
+
+Generate realistic dialogue.
+
+Support voice chat.
+
+Support text chat.
+
+Conversation feedback
+
+Confidence score
+
+Alternative responses
+
+==================================================
+
+3.
+Anonymous Wisdom Engine
+
+Students can anonymously ask
+
+"I feel lost."
+
+"I think I chose the wrong branch."
+
+"I regret my decision."
+
+"I am scared."
+
+Instead of live chat,
+
+AI should retrieve multiple anonymous experiences,
+
+cluster them,
+
+summarize them,
+
+and generate one synthesized answer.
+
+No raw messages should be shown.
+
+==================================================
+
+4.
+Financial Clarity Suite
+
+CTC Decoder
+
+Upload Offer Letter
+
+Extract
+
+Base Salary
+
+Bonus
+
+Stocks
+
+Joining Bonus
+
+Variable Pay
+
+Take Home Salary
+
+Monthly Income
+
+Tax
+
+Visualization
+
+Expense Tracker
+
+Budget Planner
+
+Hostel expenses
+
+Mess
+
+Rent
+
+Travel
+
+Food
+
+Shopping
+
+Graphs
+
+Loan Calculator
+
+Education Loan
+
+EMI
+
+Interest
+
+Salary impact
+
+Branch-wise salary benchmarking
+
+Anonymous salary statistics
+
+==================================================
+AI CHAT
+==================================================
+
+Modern ChatGPT-like interface
+
+Streaming responses
+
+Markdown support
+
+Code blocks
+
+Tables
+
+Images
+
+Typing animation
+
+Stop generation
+
+Regenerate
+
+Copy response
+
+Share conversation
+
+Pin conversation
+
+Rename conversation
+
+Delete conversation
+
+Conversation history
+
+==================================================
+SIDEBAR FEATURES
+==================================================
+
+Pinned Chats
+
+Recent Chats
+
+Folders
+
+Search Conversations
+
+Delete
+
+Rename
+
+Archive
+
+Export PDF
+
+Export Markdown
+
+==================================================
+THREE DOT MENU
+==================================================
+
+Rename
+
+Pin
+
+Archive
+
+Delete
+
+Export
+
+Share
+
+Duplicate Chat
+
+==================================================
+VOICE FEATURES
+==================================================
+
+Speech to Text
+
+Text to Speech
+
+Microphone button
+
+Wave animation
+
+==================================================
+PROFILE PAGE
+==================================================
+
+Avatar
+
+Name
+
+University
+
+Department
+
+Year
+
+Privacy Settings
+
+API Keys
+
+Theme
+
+Logout
+
+==================================================
+SETTINGS
+==================================================
+
+Dark Mode
+
+Notification Settings
+
+Language
+
+Privacy
+
+Delete Account
+
+==================================================
+ADMIN PANEL
+==================================================
+
+User Analytics
+
+Anonymous Insights
+
+AI Usage
+
+Reports
+
+Feedback
+
+==================================================
+AI FEATURES
+==================================================
+
+RAG Pipeline
+
+Embedding Generation
+
+Conversation Memory
+
+Context Retrieval
+
+Prompt Engineering
+
+Long-term Memory
+
+Semantic Search
+
+Similarity Search
+
+==================================================
+PRIVACY
+==================================================
+
+Anonymous IDs
+
+End-to-End Encryption
+
+PII Detection
+
+Automatic Name Removal
+
+Consent Management
+
+No personal data shown.
+
+==================================================
+DATABASE
+==================================================
+
+Design complete PostgreSQL schema
+
+Users
+
+Chats
+
+Messages
+
+Anonymous Experiences
+
+Financial Records
+
+Offer Letters
+
+Budgets
+
+Conversation History
+
+Reports
+
+Feedback
+
+==================================================
+API STRUCTURE
+==================================================
+
+Build production-ready REST APIs.
+
+Authentication
+
+Chat
+
+Decision Engine
+
+Rehearsal
+
+Finance
+
+Analytics
+
+Profile
+
+Feedback
+
+==================================================
+PROJECT STRUCTURE
+==================================================
+
+Use clean architecture.
+
+Frontend
+
+Backend
+
+Components
+
+Hooks
+
+Utils
+
+Contexts
+
+Services
+
+Models
+
+Routes
+
+Controllers
+
+Repository
+
+Config
+
+Middleware
+
+==================================================
+UI QUALITY
+==================================================
+
+Smooth transitions
+
+Framer Motion animations
+
+Skeleton loading
+
+Toast notifications
+
+Responsive
+
+Accessibility
+
+Lazy loading
+
+Infinite scrolling
+
+Beautiful charts
+
+Modern cards
+
+Floating action buttons
+
+Keyboard shortcuts
+
+==================================================
+BONUS FEATURES
+==================================================
+
+AI-generated mind maps
+
+Decision timeline
+
+Mood journal
+
+Calendar integration
+
+Google Calendar sync
+
+Reminder system
+
+File upload
+
+PDF upload
+
+Image upload
+
+Voice upload
+
+Export reports
+
+Share decision summary
+
+==================================================
+DELIVERABLES
+==================================================
+
+Generate
+
+Complete frontend
+
+Complete backend
+
+Database schema
+
+Folder structure
+
+API documentation
+
+Component architecture
+
+Reusable React components
+
+FastAPI backend
+
+Authentication
+
+Deployment configuration
+
+Environment variables
+
+README
+
+Docker support
+
+Everything should be modular, scalable, production-ready, and follow best software engineering practices.
+
+The final product should look polished enough to win a national AI hackathon and be ready for real-world deployment.
